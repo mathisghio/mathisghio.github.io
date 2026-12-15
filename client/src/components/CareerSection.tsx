@@ -327,6 +327,36 @@ const timelineData = [
             </div>
           ))}
         </div>
+        <div className="grid grid-cols-2 gap-4">
+          <img
+            src="https://pub-38428999559d41479eff9ecf488793a4.r2.dev/vice%20world%20title.jpg"
+            alt="Vice World Champion podium 2026"
+            className={imgShadow}
+            loading="lazy"
+            style={{ objectPosition: 'center 25%' }}
+          />
+          <img
+            src="https://pub-38428999559d41479eff9ecf488793a4.r2.dev/port%C3%A9%20podium.jpg"
+            alt="Celebrating the 2026 World podium in Jericoacoara"
+            className={imgShadow}
+            loading="lazy"
+            style={{ objectPosition: '40% 35%' }}
+          />
+          <img
+            src="https://pub-38428999559d41479eff9ecf488793a4.r2.dev/action%202026.jpg"
+            alt="Racing at the 2026 Wingfoil Racing World Cup in Jericoacoara"
+            className={imgShadow}
+            loading="lazy"
+            style={{ objectPosition: '28% 30%' }}
+          />
+          <img
+            src="https://pub-38428999559d41479eff9ecf488793a4.r2.dev/podium%20test%20event.jpg"
+            alt="Podium at the World Sailing Test Event in Gdynia"
+            className={imgShadow}
+            loading="lazy"
+            style={{ objectPosition: '45% 35%' }}
+          />
+        </div>
       </div>
     ),
   },

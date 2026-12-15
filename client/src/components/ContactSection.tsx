@@ -634,7 +634,7 @@ export function ContactSection() {
             </div>
             <div className="text-center">
               <p className="font-body text-xs" style={{ color: 'rgba(148,163,184,0.75)' }}>
-                © 2026 Mathis Ghio · Wingfoil Racing<br className="sm:hidden" /><span className="hidden sm:inline"> · </span>Photos&nbsp;: Robert Hajduk · Jean Souville · JM. Cornu · Iset Segura · Salomé Vermesch
+                © 2026 Mathis Ghio · Wingfoil Racing<br className="sm:hidden" /><span className="hidden sm:inline"> · </span>Photos&nbsp;: Robert Hajduk · Jean Souville · JM. Cornu · Iset Segura · Salomé Vermesch · Szymon Sikora
               </p>
               <p className="font-body mt-1" style={{ fontSize: '10px', color: 'rgba(148,163,184,0.75)' }}>
                 Protected by reCAPTCHA —{' '}

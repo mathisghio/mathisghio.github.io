@@ -1,7 +1,7 @@
 import { useInView } from '@/hooks/useInView'
 
 
-const ABOUT_WATER = 'https://pub-38428999559d41479eff9ecf488793a4.r2.dev/portrait_terre_debgqe.jpg'
+const ABOUT_WATER = 'https://pub-38428999559d41479eff9ecf488793a4.r2.dev/profile%20pic.jpg'
 const ABOUT_LAND  = 'https://pub-38428999559d41479eff9ecf488793a4.r2.dev/portrait_eau_ggldfg.jpg'
 const HERO_IMG    = 'https://pub-38428999559d41479eff9ecf488793a4.r2.dev/hero-main_zissjo.jpg'
 
@@ -57,7 +57,7 @@ export function AboutSection() {
           </div>
           <div className="relative z-10 transition-all" style={{ opacity: inView ? 1 : 0, transform: inView ? 'translateX(0)' : 'translateX(64px)', transitionDelay: '150ms', transitionDuration: '1000ms', transitionTimingFunction: 'cubic-bezier(0.16, 1, 0.3, 1)' }}>
             <div className="about-photo-wrap relative rounded-sm overflow-hidden" style={{ border: '1px solid rgba(14, 165, 233, 0.15)', boxShadow: '0 30px 80px rgba(0,0,0,0.5)' }}>
-              <img src={ABOUT_WATER} alt="Mathis Ghio wingfoiling on water" loading="lazy" className="about-photo-img w-full h-full object-cover" style={{ filter: 'saturate(1.1) contrast(1.05)' }} />
+              <img src={ABOUT_WATER} alt="Mathis Ghio on the beach with his Chubanga race gear" loading="lazy" className="about-photo-img w-full h-full object-cover" style={{ filter: 'saturate(1.1) contrast(1.05)' }} />
               <div className="absolute inset-0" style={{ background: 'linear-gradient(to bottom, transparent 60%, rgba(8,9,14,0.6) 100%)' }} />
             </div>
             <div className="absolute -bottom-8 -left-8 w-2/5 rounded-sm overflow-hidden hidden lg:block" style={{ border: '2px solid rgba(14, 165, 233, 0.3)', boxShadow: '0 20px 50px rgba(0,0,0,0.6), 0 0 30px rgba(14, 165, 233, 0.15)', aspectRatio: '3/4' }}>
