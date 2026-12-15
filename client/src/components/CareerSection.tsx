@@ -336,6 +336,13 @@ const timelineData = [
             style={{ objectPosition: 'center 25%' }}
           />
           <img
+            src="https://pub-38428999559d41479eff9ecf488793a4.r2.dev/podium%20test%20event.jpg"
+            alt="Podium at the World Sailing Test Event in Gdynia"
+            className={imgShadow}
+            loading="lazy"
+            style={{ objectPosition: '45% 35%' }}
+          />
+          <img
             src="https://pub-38428999559d41479eff9ecf488793a4.r2.dev/port%C3%A9%20podium.jpg"
             alt="Celebrating the 2026 World podium in Jericoacoara"
             className={imgShadow}
@@ -348,13 +355,6 @@ const timelineData = [
             className={imgShadow}
             loading="lazy"
             style={{ objectPosition: '28% 30%' }}
-          />
-          <img
-            src="https://pub-38428999559d41479eff9ecf488793a4.r2.dev/podium%20test%20event.jpg"
-            alt="Podium at the World Sailing Test Event in Gdynia"
-            className={imgShadow}
-            loading="lazy"
-            style={{ objectPosition: '45% 35%' }}
           />
         </div>
       </div>
