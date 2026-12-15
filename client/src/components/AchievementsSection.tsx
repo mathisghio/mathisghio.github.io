@@ -68,11 +68,17 @@ const yearData = [
     '2× First place at Wingfoil Racing World Cups',
     'First place at Défi Wing',
   ]},
+  { year: '2026', label: 'Still on the Podium', color: '#CBD5E1', results: [
+    'Wingfoil Racing Vice World Champion — 5th consecutive season on the World podium',
+    'Second place at the World Sailing Test Event — Gdynia',
+    '4× Third place at IWSA World Cups — Hong Kong, Urla, Gizzeria, Jericoacoara',
+    '6 international podiums on 3 continents',
+  ]},
 ]
 
 export function AchievementsSection() {
   const { ref, inView } = useInView(0.1)
-  const [activeYear, setActiveYear] = useState('2025')
+  const [activeYear, setActiveYear] = useState('2026')
   const [hoveredYear, setHoveredYear] = useState<string | null>(null)
   const [hoveredResult, setHoveredResult] = useState<number | null>(null)
   const activeData = yearData.find(y => y.year === activeYear)!

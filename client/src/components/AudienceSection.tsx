@@ -13,7 +13,7 @@ const rows = [
     label: 'Live Audience',
     value: '150–200K',
     unit: 'spectators',
-    detail: '7 IWSA World Cups on the 2026 circuit · 10+ countries · official race villages and beach finals',
+    detail: 'Up to 10 IWSA World Cups on the 2027 circuit · 9 countries · official race villages and beach finals',
     hero: false,
   },
   {

@@ -39,7 +39,7 @@ const partnershipFormats = [
   {
     number: '04',
     title: 'Event & Activation',
-    description: 'Branded presence at 12 international competitions across 3 continents on the 2026 circuit. On-site visibility where the audience is live and engaged.',
+    description: 'Branded presence at 13 international competitions across 5 continents on the 2027 circuit. On-site visibility where the audience is live and engaged.',
   },
 ]
 

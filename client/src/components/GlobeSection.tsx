@@ -19,27 +19,35 @@ interface Comp {
   id: number; name: string; location: string
   flag: string; date: string; month: string
   lat: number; lng: number; type: CompType
+  tbc?: boolean
 }
+const SEASON = 2027
 const COMPS: Comp[] = [
-  { id:0, name:'IWSA World Cup N°1',                        location:'Hong Kong, China',        flag:'🇭🇰', date:'Feb 4–8',       month:'FEB', lat:22.30, lng:114.20, type:'world_cup'   },
-  { id:1, name:'IWSA Formula Wing European Championship',   location:'Naples, Italy',           flag:'🇮🇹', date:'Apr 8–12',      month:'APR', lat:40.85, lng:14.27,  type:'european'    },
-  { id:2, name:'Défi Wing',                                 location:'Gruissan, France',        flag:'🇫🇷', date:'May 11–13',     month:'MAY', lat:43.11, lng:3.09,   type:'national'    },
-  { id:3, name:'IWSA World Cup N°2',                        location:'Urla, Türkiye',           flag:'🇹🇷', date:'May 19–23',     month:'MAY', lat:38.32, lng:26.76,   type:'world_cup'   },
-  { id:4, name:'IWSA World Cup N°3',                        location:'Silvaplana, Switzerland', flag:'🇨🇭', date:'Jun 16–20',     month:'JUN', lat:46.47, lng:9.80,   type:'world_cup'   },
-  { id:5, name:'IWSA World Cup N°4',                        location:'Gizzeria, Italy',         flag:'🇮🇹', date:'Jul 8–12',      month:'JUL', lat:38.97, lng:16.18,  type:'world_cup'   },
-  { id:11, name:'2027 World Sailing Test Event',             location:'Gdynia, Poland',          flag:'🇵🇱', date:'Jul 15–18',     month:'JUL', lat:54.35, lng:18.53,  type:'world_champ' },
-  { id:6, name:'IWSA Formula Wing World Championship',      location:'Istanbul, Türkiye',       flag:'🇹🇷', date:'Aug 11–15',     month:'AUG', lat:41.01, lng:28.98,  type:'world_champ' },
-  { id:7, name:'IWSA World Cup N°5',                        location:'Cagliari, Sardinia',      flag:'🇮🇹', date:'Sep 30–Oct 4',  month:'OCT', lat:39.22, lng:9.12,   type:'world_cup'   },
-  { id:10, name:'IWSA World Cup N°6',                       location:'Jericoacoara, Brazil',    flag:'🇧🇷', date:'Dec 1–5',       month:'DEC', lat:-2.80, lng:-40.50, type:'world_cup'   },
+  { id:0,  name:'Dakhla Drifter Défi',                       location:'Dakhla, Morocco',         flag:'🇲🇦', date:'Jan 27–31',     month:'JAN', lat:23.70, lng:-15.95,  type:'national'                },
+  { id:1,  name:'IWSA World Cup',                            location:'Hong Kong, China',        flag:'🇭🇰', date:'Mar 3–6',       month:'MAR', lat:22.30, lng:114.20,  type:'world_cup'               },
+  { id:2,  name:'IWSA World Cup',                            location:'Dakhla, Morocco',         flag:'🇲🇦', date:'Apr 5–9',       month:'APR', lat:23.88, lng:-15.78,  type:'world_cup',   tbc:true   },
+  { id:3,  name:'IWSA European Championship',                location:'Cannes, France',          flag:'🇫🇷', date:'Apr 27–30',     month:'APR', lat:43.55, lng:7.01,    type:'european'                },
+  { id:4,  name:'Défi Wing',                                 location:'Gruissan, France',        flag:'🇫🇷', date:'May 3–5',       month:'MAY', lat:43.11, lng:3.09,    type:'national'                },
+  { id:5,  name:'IWSA World Cup',                            location:'Naples, Italy',           flag:'🇮🇹', date:'May 20–23',     month:'MAY', lat:40.85, lng:14.27,   type:'world_cup',   tbc:true   },
+  { id:6,  name:'IWSA World Cup',                            location:'Silvaplana, Switzerland', flag:'🇨🇭', date:'Jun 21–25',     month:'JUN', lat:46.47, lng:9.80,    type:'world_cup',   tbc:true   },
+  { id:7,  name:'IWSA World Cup',                            location:'San Francisco, USA',      flag:'🇺🇸', date:'Jul 14–17',     month:'JUL', lat:37.81, lng:-122.45, type:'world_cup'               },
+  { id:8,  name:'IWSA World Cup',                            location:'Türkiye',                 flag:'🇹🇷', date:'Aug 11–14',     month:'AUG', lat:38.32, lng:26.76,   type:'world_cup',   tbc:true   },
+  { id:9,  name:'IWSA World Cup',                            location:'China',                   flag:'🇨🇳', date:'Sep 6–9',       month:'SEP', lat:22.78, lng:115.37,  type:'world_cup',   tbc:true   },
+  { id:10, name:'IWSA World Cup',                            location:'South Korea',             flag:'🇰🇷', date:'Sep 15–18',     month:'SEP', lat:33.45, lng:126.55,  type:'world_cup',   tbc:true   },
+  { id:11, name:'IWSA World Cup',                            location:'Sardinia, Italy',         flag:'🇮🇹', date:'Oct 1–5',       month:'OCT', lat:39.22, lng:9.12,    type:'world_cup',   tbc:true   },
+  { id:12, name:'IWSA World Cup',                            location:'Brazil',                  flag:'🇧🇷', date:'Nov 23–26',     month:'NOV', lat:-2.80, lng:-40.50,  type:'world_cup',   tbc:true   },
 ]
+const dateLabel = (c: Comp) => c.tbc ? `${c.date} · TBC` : c.date
+const COUNTRY_COUNT = 9
+const USED_TYPES = new Set(COMPS.map(c => c.type))
 const TC: Record<CompType, string> = {
   world_champ:'#F59E0B', world_cup:'#EC4899', european:'#0EA5E9', national:'#A78BFA',
 }
 const TL: Record<CompType, string> = {
   world_champ: 'IWSA Formula Wing World Championship',
   world_cup:   'IWSA World Cup',
-  european:    'IWSA Formula Wing European Champ.',
-  national:    'National',
+  european:    'IWSA European Championship',
+  national:    'Independent Events',
 }
 
 /* ═══════════════════════════════════════════════════════════════════════════
@@ -176,7 +184,7 @@ function drawInfoPanel(
 
     ctx.fillStyle = color
     ctx.font = `500 9.5px "DM Sans", system-ui, sans-serif`
-    ctx.fillText(comp.date, rx + PAD, ry + 42)
+    ctx.fillText(dateLabel(comp), rx + PAD, ry + 42)
 
     ctx.restore()
     ctx.restore()
@@ -196,7 +204,7 @@ function drawInfoPanel(
     const w2 = ctx.measureText(comp.location).width
 
     ctx.font = `500 11px "DM Sans", system-ui, sans-serif`
-    const w3 = ctx.measureText(comp.date).width
+    const w3 = ctx.measureText(dateLabel(comp)).width
 
     ctx.font = `9.5px "DM Sans", system-ui, sans-serif`
     const w4 = ctx.measureText(TL[comp.type].toUpperCase()).width
@@ -256,7 +264,7 @@ function drawInfoPanel(
 
     ctx.fillStyle = color
     ctx.font = `500 11px "DM Sans", system-ui, sans-serif`
-    ctx.fillText(comp.date, rx + PAD, ry + 59)
+    ctx.fillText(dateLabel(comp), rx + PAD, ry + 59)
 
     ctx.fillStyle = 'rgba(148,163,184,0.30)'
     ctx.font = `9.5px "DM Sans", system-ui, sans-serif`
@@ -1068,7 +1076,7 @@ function CompCard({comp,isActive,onEnter,onLeave,onClick,domRef,isDesktop}:{comp
       <div style={{width:'3px',background:isActive?`linear-gradient(to bottom,${color},${color}55)`:`${color}28`,flexShrink:0,transition:'background 0.25s'}}/>
       <div style={{padding:'9px 11px',borderRight:'1px solid rgba(255,255,255,0.04)',minWidth:'52px',flexShrink:0,display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center'}}>
         <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:'1.05rem',color:isActive?color:'rgba(148,163,184,0.75)',letterSpacing:'0.06em',lineHeight:1.1,transition:'color 0.25s'}}>{comp.month}</div>
-        <div style={{fontSize:'0.52rem',color:'rgba(148,163,184,0.75)',marginTop:'2px',letterSpacing:'0.1em',fontFamily:"'DM Sans',sans-serif"}}>2026</div>
+        <div style={{fontSize:'0.52rem',color:'rgba(148,163,184,0.75)',marginTop:'2px',letterSpacing:'0.1em',fontFamily:"'DM Sans',sans-serif"}}>{SEASON}</div>
       </div>
       <div style={{flex:1,padding:'9px 11px',minWidth:0}}>
         <div style={{display:'flex',alignItems:'center',gap:'5px',marginBottom:'4px'}}>
@@ -1077,7 +1085,7 @@ function CompCard({comp,isActive,onEnter,onLeave,onClick,domRef,isDesktop}:{comp
         </div>
         <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',gap:'6px'}}>
           <span style={{color:'rgba(148,163,184,0.75)',fontSize:'0.6rem',overflow:'hidden',textOverflow:'ellipsis',whiteSpace:'nowrap',fontFamily:"'DM Sans',sans-serif"}}>{comp.location}</span>
-          <span style={{color:isActive?color:'rgba(148,163,184,0.75)',fontSize:'0.58rem',flexShrink:0,fontFamily:"'DM Sans',sans-serif",fontWeight:500,transition:'color 0.25s'}}>{comp.date}</span>
+          <span style={{color:isActive?color:'rgba(148,163,184,0.75)',fontSize:'0.58rem',flexShrink:0,fontFamily:"'DM Sans',sans-serif",fontWeight:500,transition:'color 0.25s'}}>{comp.date}{comp.tbc&&<span style={{marginLeft:'5px',padding:'1px 4px',borderRadius:'3px',border:'1px solid rgba(148,163,184,0.35)',color:'rgba(148,163,184,0.85)',fontSize:'0.5rem',letterSpacing:'0.08em'}}>TBC</span>}</span>
         </div>
       </div>
       <div style={{padding:'9px 10px',display:'flex',alignItems:'center'}}>
@@ -1211,7 +1219,7 @@ export function GlobeSection() {
       <div className="container relative z-10">
 
         <div className="mb-14 transition-all duration-700" style={{opacity:inView?1:0,transform:inView?'translateY(0)':'translateY(20px)'}}>
-          <SectionHeader label="2026 Season" line1="RACE" line2="CALENDAR"/>
+          <SectionHeader label={`${SEASON} Season`} line1="RACE" line2="CALENDAR"/>
         </div>
 
         <div className="grid lg:grid-cols-[1fr_380px] gap-8 lg:gap-10 items-start">
@@ -1231,9 +1239,9 @@ export function GlobeSection() {
           <div className="flex flex-col">
             <motion.div initial={{opacity:0,x:20}} animate={inView?{opacity:1,x:0}:{}} transition={{duration:.4,delay:.1}}
               className="flex items-center justify-between mb-4">
-              <p style={{fontFamily:"'DM Sans',sans-serif",fontSize:'0.65rem',color:'rgba(148,163,184,0.75)',letterSpacing:'0.2em',textTransform:'uppercase'}}>12 events · 7 countries</p>
+              <p style={{fontFamily:"'DM Sans',sans-serif",fontSize:'0.65rem',color:'rgba(148,163,184,0.75)',letterSpacing:'0.2em',textTransform:'uppercase'}}>{COMPS.length} events · {COUNTRY_COUNT} countries · {COMPS.filter(c=>c.tbc).length} TBC</p>
               <div className="flex items-center gap-2.5">
-                {(Object.entries(TC) as [CompType,string][]).map(([type,color])=>(
+                {(Object.entries(TC) as [CompType,string][]).filter(([type])=>USED_TYPES.has(type)).map(([type,color])=>(
                   <div key={type} style={{width:'6px',height:'6px',borderRadius:'50%',background:color}}/>
                 ))}
               </div>
@@ -1265,7 +1273,7 @@ export function GlobeSection() {
 
             <motion.div initial={{opacity:0}} animate={inView?{opacity:1}:{}} transition={{duration:.4,delay:.75}}
               className="mt-5 pt-4 flex flex-wrap gap-x-4 gap-y-1.5" style={{borderTop:'1px solid rgba(255,255,255,0.04)'}}>
-              {(Object.entries(TL) as [CompType,string][]).map(([type,label])=>(
+              {(Object.entries(TL) as [CompType,string][]).filter(([type])=>USED_TYPES.has(type)).map(([type,label])=>(
                 <div key={type} className="flex items-center gap-1.5">
                   <div style={{width:'7px',height:'7px',borderRadius:'50%',background:TC[type],flexShrink:0}}/>
                   <span style={{color:'rgba(148,163,184,0.75)',fontSize:'0.62rem',fontFamily:"'DM Sans',sans-serif",letterSpacing:'0.06em'}}>{label}</span>

@@ -309,6 +309,27 @@ const timelineData = [
       </div>
     ),
   },
+  {
+    title: '2026',
+    content: (
+      <div>
+        <p className="font-body text-xs md:text-sm font-normal mb-3" style={{ color: 'rgba(241,245,249,0.75)' }}>
+          After four consecutive world titles, every rival on the circuit raced to beat me. I finished Vice World Champion,
+          with six international podiums on three continents. Silver is not the goal, it is the fuel for 2027.
+        </p>
+        <p className="font-body text-xs md:text-sm font-normal mb-4" style={{ color: 'rgba(148,163,184,0.75)' }}>
+          New equipment partners, a rebuilt program, one objective: take the title back.
+        </p>
+        <div className="mb-4 md:mb-8">
+          {['🥈 Wingfoil Racing Vice World Champion — 5th consecutive season on the World podium', '🥈 Second place at the World Sailing Test Event — Gdynia', '🥉 4× Third place at IWSA World Cups — Hong Kong, Urla, Gizzeria, Jericoacoara'].map((item, i) => (
+            <div key={i} className="flex gap-2 items-center text-xs md:text-sm mb-1 font-semibold" style={{ color: 'rgba(203,213,225,0.95)' }}>
+              {item}
+            </div>
+          ))}
+        </div>
+      </div>
+    ),
+  },
 ]
 
 export function CareerSection() {
