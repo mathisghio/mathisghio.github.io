@@ -24,7 +24,7 @@ export function AboutSection() {
               <h2 className="font-display leading-none mb-8" style={{ fontSize: 'clamp(48px, 7vw, 96px)', color: '#0EA5E9' }}>BEHIND THE WING</h2>
             </div>
             {[
-              { text: "French professional wingfoil athlete. Five World Championships, four European titles, 41.40 knots speed record. International competition since age seven.", delay: '300ms' },
+              { text: "French professional wingfoil athlete. Five world titles, four European titles, 41.40 knots speed record. International competition since age seven.", delay: '300ms' },
               { text: "Member of the French Elite Athlete list since 2017. Currently studying Materials Science Engineering at INSA Lyon's Sport-Study programme, combining elite athletics and engineering at the highest level.", delay: '400ms' },
               { text: "R&D partnerships with Ozone, Tarifa Foil Boards, and Forward Wip. Riding Chubanga foils. Four on-water sessions weekly, three indoor. Every detail optimized.", delay: '500ms' },
             ].map((p, i) => (
