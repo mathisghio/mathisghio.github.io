@@ -354,7 +354,7 @@ const timelineData = [
             alt="Podium at the World Sailing Test Event in Gdynia"
             className={imgShadow}
             loading="lazy"
-            style={{ objectPosition: '40% 38%' }}
+            style={{ objectPosition: '40% 62%' }}
           />
         </div>
       </div>
