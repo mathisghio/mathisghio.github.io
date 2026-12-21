@@ -26,12 +26,10 @@ const PARTNERS_SCHEMA = {
         'https://instagram.com/mathisghio',
         'https://www.facebook.com/MathisGhioWing',
         'https://fr.linkedin.com/in/mathis-ghio-93075515a',
-        'https://ozonekites.com/team/mathis-ghio/',
       ],
       description: '5× Wingfoil Racing World Champion, 4× European Champion. Speed record holder at 41.40 knots. Based in Marseille, France.',
       award: ['5× Wingfoil Racing World Champion', '4× Formula Wing European Champion', '41.40 kts Speed Record'],
       affiliation: [
-        { '@type': 'Organization', name: 'Ozone', url: 'https://ozonekites.com' },
         { '@type': 'Organization', name: 'Chubanga' },
         { '@type': 'Organization', name: 'Tarifa Foil Boards' },
         { '@type': 'Organization', name: 'Forward WIP' },
@@ -91,7 +89,6 @@ const PARTNERS_SCHEMA = {
 }
 
 const titlePartners = [
-  { name: 'Ozone',       description: 'Wing & kite manufacturer and R&D partner',   url: 'https://ozonekites.com/team/mathis-ghio/' },
   { name: 'Forward WIP', description: 'Protection & accessories partner',         url: 'https://www.forward-wip.com/fr/team/mathis-ghio/' },
   { name: 'The SeaCleaners', description: 'Ocean protection NGO · Official Ambassador', url: 'https://www.theseacleaners.org/' },
 ]
@@ -261,7 +258,7 @@ export default function PartnersPage() {
           <p style={{ fontFamily: 'DM Sans, sans-serif', fontSize: '14px', color: 'rgba(148,163,184,0.6)', marginBottom: '32px' }}>
             Brands already partnered with Mathis
           </p>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '12px', marginBottom: '20px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '12px', marginBottom: '20px' }}>
             {titlePartners.map((p, i) => (
               <a key={i} href={p.url} target="_blank" rel="noopener noreferrer"
                 style={{ background: 'rgba(255,255,255,0.02)', border: '1px solid rgba(245,158,11,0.12)', borderRadius: '6px', padding: '20px', textDecoration: 'none', textAlign: 'center' }}>

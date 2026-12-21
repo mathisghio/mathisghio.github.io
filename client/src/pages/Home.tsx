@@ -37,13 +37,11 @@ const HOME_SCHEMA = {
     'https://instagram.com/mathisghio',
     'https://www.facebook.com/MathisGhioWing',
     'https://fr.linkedin.com/in/mathis-ghio-93075515a',
-    'https://ozonekites.com/team/mathis-ghio/',
   ],
   description: '5× Wingfoil Racing World Champion, 4× European Champion. Speed record holder at 41.40 knots. Based in Marseille, France.',
   award: ['5× Wingfoil Racing World Champion', '4× Formula Wing European Champion', '41.40 kts Speed Record'],
   knowsAbout: ['Wingfoil Racing', 'Hydrofoil', 'Watersports', 'Brand Partnerships'],
   affiliation: [
-    { '@type': 'Organization', name: 'Ozone', url: 'https://ozonekites.com' },
     { '@type': 'Organization', name: 'Chubanga' },
     { '@type': 'Organization', name: 'Tarifa Foil Boards' },
     { '@type': 'Organization', name: 'Forward WIP' },

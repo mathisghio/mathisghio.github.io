@@ -7,7 +7,6 @@ import { ExternalLink } from 'lucide-react'
 const WebGLShader = lazy(() => import('@/components/ui/web-gl-shader').then(m => ({ default: m.WebGLShader })))
 
 const titlePartners = [
-  { name: 'Ozone',       url: 'https://ozonekites.com/team/mathis-ghio/',          description: 'Wing & kite manufacturer and R&D partner',   logoText: 'OZONE'       },
   { name: 'Forward WIP', url: 'https://www.forward-wip.com/fr/team/mathis-ghio/',  description: 'Protection & accessories partner',         logoText: 'FORWARD WIP' },
   { name: 'The SeaCleaners', url: 'https://www.theseacleaners.org/',             description: 'Ocean protection NGO · Official Ambassador', logoText: 'THE SEACLEANERS' },
 ]
@@ -103,7 +102,7 @@ export function PartnersSection() {
           <h3 className="font-body text-xs uppercase tracking-widest mb-5 lg:mb-8" style={{ color: 'rgba(245,158,11,0.7)', letterSpacing: '0.2em' }}>
             Title Partners
           </h3>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {titlePartners.map((partner, i) => (
               <a key={i} href={partner.url} target="_blank" rel="noopener noreferrer"
                 className="group relative p-5 lg:p-8 rounded-sm card-hover flex flex-col items-center text-center overflow-hidden"

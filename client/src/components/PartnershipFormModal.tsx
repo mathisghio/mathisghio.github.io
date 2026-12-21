@@ -154,7 +154,7 @@ export function PartnershipFormModal({ trigger }: Props) {
                 </div>
                 <div>
                   <label style={labelStyle}>Company *</label>
-                  <input name="company" required value={form.company} onChange={handleChange} placeholder="Ozone Kites" style={inputStyle} />
+                  <input name="company" required value={form.company} onChange={handleChange} placeholder="Your company" style={inputStyle} />
                 </div>
               </div>
 

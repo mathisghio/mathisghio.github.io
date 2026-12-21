@@ -217,7 +217,7 @@ const timelineData = [
           A standout season defending my Wingfoil Racing World title for a 3rd consecutive year, earning a 3rd consecutive European title, and three additional World Cup victories.
         </p>
         <div className="mb-4 md:mb-8">
-          {['🏆 Wingfoil Racing World Champion — 3rd consecutive title', '🥇 Formula Wing European Champion — 3rd consecutive European title', '3× First place at Wingfoil Racing World Cups', 'First place at Défi Wing', 'Start of the R&D partnership with Ozone'].map((item, i) => (
+          {['🏆 Wingfoil Racing World Champion — 3rd consecutive title', '🥇 Formula Wing European Champion — 3rd consecutive European title', '3× First place at Wingfoil Racing World Cups', 'First place at Défi Wing'].map((item, i) => (
             <div key={i} className="flex gap-2 items-center text-xs md:text-sm mb-1 font-medium" style={{ color: 'rgba(14,165,233,0.9)' }}>
               {item}
             </div>
