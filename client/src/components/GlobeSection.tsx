@@ -31,7 +31,6 @@ const COMPS: Comp[] = [
   { id:4,  name:'Défi Wing',                                 location:'Gruissan, France',        flag:'🇫🇷', date:'May 3–5',       month:'MAY', lat:43.11, lng:3.09,    type:'national'                },
   { id:5,  name:'IWSA World Cup',                            location:'Naples, Italy',           flag:'🇮🇹', date:'May 20–23',     month:'MAY', lat:40.85, lng:14.27,   type:'world_cup',   tbc:true   },
   { id:6,  name:'IWSA World Cup',                            location:'Silvaplana, Switzerland', flag:'🇨🇭', date:'Jun 22–26',     month:'JUN', lat:46.47, lng:9.80,    type:'world_cup'               },
-  { id:7,  name:'Formula Wing North American Championship',  location:'San Francisco, USA',      flag:'🇺🇸', date:'Jul 14–18',     month:'JUL', lat:37.81, lng:-122.45, type:'world_cup'               },
   { id:8,  name:'IWSA World Cup',                            location:'Akyaka, Türkiye',         flag:'🇹🇷', date:'Aug 10–14',     month:'AUG', lat:37.05, lng:28.33,   type:'world_cup'               },
   { id:9,  name:'IWSA World Cup',                            location:'China',                   flag:'🇨🇳', date:'Sep 6–10',      month:'SEP', lat:22.78, lng:115.37,  type:'world_cup',   tbc:true   },
   { id:10, name:'IWSA World Cup',                            location:'South Korea',             flag:'🇰🇷', date:'Sep 15–19',     month:'SEP', lat:33.45, lng:126.55,  type:'world_cup',   tbc:true   },

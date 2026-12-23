@@ -39,7 +39,7 @@ const partnershipFormats = [
   {
     number: '04',
     title: 'Event & Activation',
-    description: 'Branded presence at 14 international competitions across 5 continents on the 2027 circuit. On-site visibility where the audience is live and engaged.',
+    description: 'Branded presence at 13 international competitions across 5 continents on the 2027 circuit. On-site visibility where the audience is live and engaged.',
   },
 ]
 
@@ -178,7 +178,7 @@ export function SportSection() {
                 Make your brand part of the story.
               </h3>
               <p className="font-body text-sm" style={{ color: 'rgba(148,163,184,0.75)' }}>
-                Four activation formats, 14 events across 5 continents.<br className="hidden lg:block" />
+                Four activation formats, 13 events across 5 continents.<br className="hidden lg:block" />
                 An engineering-driven athlete who knows what performance brands need.
               </p>
             </div>
